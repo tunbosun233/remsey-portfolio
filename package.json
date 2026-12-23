@@ -1,0 +1,16 @@
+{
+  "name": "abdulbasit-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port=3000 --host=0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview",
+    "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
+    "check": "node --check js/script.js"
+  },
+  "devDependencies": {
+    "vite": "^8.3.0"
+  }
+}
